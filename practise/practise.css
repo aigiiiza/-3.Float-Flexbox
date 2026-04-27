@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+/*Создание модального окна*/
+/*body {*/
+/*    margin: 0;*/
+/*    font-family: Arial, sans-serif;*/
+/*    height: 100vh;*/
+/*    display: flex;*/
+/*    justify-content: center;*/
+/*    align-items: center;*/
+/*    background-color: #f0f0f0;*/
+/*}*/
+/*.overlay {*/
+/*    position: fixed;*/
+/*    top: 0;*/
+/*    left: 0;*/
+/*    width: 100%;*/
+/*    height: 100%;*/
+/*    background-color: rgba(0, 0, 0, 0.5);*/
+/*    display: none;*/
+/*    justify-content: center;*/
+/*    align-items: center;*/
+/*}*/
+/*.popup {*/
+/*    background-color: white;*/
+/*    padding: 20px;*/
+/*    border-radius: 8px;*/
+/*    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);*/
+/*    text-align: center;*/
+/*}*/
+/*.close-popup {*/
+/*    display: inline-block;*/
+/*    margin-top: 15px;*/
+/*    padding: 10px 20px;*/
+/*    border: none;*/
+/*    border-radius: 5px;*/
+/*    background-color: #007bff;*/
+/*    color: white;*/
+/*    text-decoration: none;*/
+/*    cursor: pointer;*/
+/*}*/
+/*.close-popup:hover {*/
+/*    background-color: #0056b3;*/
+/*}*/
+/*#popup:target {*/
+/*    display: flex;*/
+/*}*/
+
+
+/*Верстка блока с услугами*/
+/*.container {*/
+/*    display: flex;*/
+/*    justify-content: center;*/
+/*    gap: 40px;*/
+/*    margin-top: 20px;*/
+/*}*/
+/*.item {*/
+/*    width: 200px;*/
+/*    height: 200px;*/
+/*    display: flex;*/
+/*    flex-direction: column;*/
+/*    justify-content: center;*/
+/*    align-items: center;*/
+/*    gap: 20px;*/
+/*    padding: 0 15px;*/
+/*    text-align: center;*/
+/*    box-sizing: border-box;*/
+/*    border: 5px solid #0295ca;*/
+/*    border-radius: 5px;*/
+/*    color: #224466;*/
+/*}*/
+/*.item-img  svg {*/
+/*    width: 70px;*/
+/*    height: 70px;*/
+/*    font-size: 60px;*/
+/*    fill: #224466;*/
+/*}*/
+
+
+/*Верстка блоков мозаикой согласно макету*/
+/*.violet {*/
+/*    background-color: #a341b8;*/
+/*}*/
+/*.green {*/
+/*    background-color: #00a946;*/
+/*}*/
+/*.red {*/
+/*    background-color: #ff4d2f;*/
+/*}*/
+/*.blue {*/
+/*    background-color: #00acec;*/
+/*}*/
+/*.d-flex {*/
+/*    display: flex;*/
+/*}*/
+/*.d-flex-column {*/
+/*    display: flex;*/
+/*    flex-direction: column;*/
+/*}*/
+/*.full {*/
+/*    flex: 1;*/
+/*}*/
+/*.gap-5 {*/
+/*    gap: 5px;*/
+/*}*/
+/*.top-radius {*/
+/*    border-radius: 5px 5px 0 0;*/
+/*}*/
+/*.full-radius {*/
+/*    border-radius: 5px;*/
+/*}*/
+/*.container {*/
+/*    display: flex;*/
+/*    justify-content: center;*/
+/*    gap: 5px;*/
+/*    margin-top: 20px;*/
+/*    max-width: 650px;*/
+/*}*/
+/*.container > div {*/
+/*    height: 300px;*/
+/*}*/
+/*.first .violet {*/
+/*    height: 130px;*/
+/*}*/
+/*.first > .d-flex {*/
+/*    height: 100px;*/
+/*}*/
+/*.first > .d-flex > .d-flex-column .blue {*/
+/*    height: 20px;*/
+/*}*/
+/*.second > .d-flex {*/
+/*    height: 210px;*/
+/*}*/
+/*.second > .d-flex > .d-flex-column .blue {*/
+/*    height: 50px;*/
+/*}*/
+/*.third > .green {*/
+/*    height: 50px;*/
+/*}*/
+/*.third > .d-flex .blue {*/
+/*    width: 50px;*/
+/*    height: 50px;*/
+/*}*/
+/*.third > .violet {*/
+/*    height: 165px;*/
+/*}*/
+
+/*Верстка блока с тарифами и ценами*/
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #B3B3B3; }
+
+.block-name {
+    background-color: #585870;
+    color: white;
+    text-align: center;
+    width: 100%;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+.block {
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    margin: 0 auto;
+    gap: 20px;
+}
+.block-item:hover .block-item-name {
+    color: white;
+    background-color: #585870;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.block-item {
+    background-color: white;
+    color: #585870;
+    border-radius: 10px;
+}
+
+.block-item-name {
+    padding: 20px 0;
+}
+
+.block-item:hover .price-month {
+    background-color: #fa7500;
+}
+
+.price-month {
+    background-color: #585870;
+    color: white;
+    padding: 10px 0;
+}
+
+.transparent {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.options {
+    padding: 20px;
+}
+
+.options ul li  {
+    list-style: none;
+    font-weight: lighter;
+    line-height: 22px;
+}
+
+.options-bold {
+    font-weight: bold;
+}
+
+.action {
+    padding: 10px;
+}
+
+.action-button {
+    padding: 7px 0;
+    width: 100%;
+    color: #585870;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+.block-item:hover .action-button {
+    background-color: #fa7500;
+    color: white;
+}
